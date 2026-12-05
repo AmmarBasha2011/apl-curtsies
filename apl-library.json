@@ -1,0 +1,20 @@
+{
+  "name": "curtsies",
+  "package": "curtsies",
+  "version": "1.0.0",
+  "title": "مكتبة curtsies — مكتبة curtsies للغة APL للغة APL",
+  "description": "مكتبة curtsies للغة APL. كلمات عربية للغة APL تلف حزمة curtsies.",
+  "entry": "curtsies_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "curtsies"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "curtsies"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-curtsies"
+}
