@@ -3,7 +3,7 @@
  "package": "curtsies",
  "version": "1.0.0",
  "title": "مكتبة curtsies للغة APL",
- "description": "مكتبة curtsies للغة APL. كلمات عربية للغة APL تلف حزمة curtsies.",
+ "description": "واجهة طرفية شبيهة بـ curses بأسماء عربية: أوضاع الطرفية، والنصوص الملوّنة، ومفاتيحها.",
  "entry": "curtsies_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
